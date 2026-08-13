@@ -30,31 +30,31 @@
 # /docs/ 只匹配根目录下的 docs 目录（含子目录）
 # /docs/ @your-github-username
 # ------------------------------------------------------------
-/docs/ @weijiji
+/docs/ @witewiki
 
 # ------------------------------------------------------------
 # 前端（React + Vite）
 # /client/ @your-github-username
 # ------------------------------------------------------------
-/client/ @weijiji
+/client/ @witewiki
 
 # ------------------------------------------------------------
 # 后端（Express + Knex）
 # /server/ @your-github-username
 # ------------------------------------------------------------
-/server/ @weijiji
+/server/ @witewiki
 
 # ------------------------------------------------------------
 # 共享引擎（form-engine-core，纯逻辑）
 # /shared/ @your-github-username
 # ------------------------------------------------------------
-/shared/ @weijiji
+/shared/ @witewiki
 
 # ------------------------------------------------------------
 # HTML 原型
 # /prototype/ @your-github-username
 # ------------------------------------------------------------
-/prototype/ @weijiji
+/prototype/ @witewiki
 
 # ------------------------------------------------------------
 # 部署与容器编排
@@ -62,8 +62,8 @@
 # /docker/ @your-github-username
 # /docker-compose.yml @your-github-username
 # ------------------------------------------------------------
-/docker/ @weijiji
-/docker-compose.yml @weijiji
+/docker/ @witewiki
+/docker-compose.yml @witewiki
 
 # ------------------------------------------------------------
 # 根目录的关键配置文件（改了会影响所有人，单独归属）
@@ -72,17 +72,17 @@
 # /openapi.yaml @your-github-username
 # /.gitignore @your-github-username
 # ------------------------------------------------------------
-/package.json @weijiji
-/package-lock.json @weijiji
-/openapi.yaml @weijiji
-/.gitignore @weijiji
+/package.json @witewiki
+/package-lock.json @witewiki
+/openapi.yaml @witewiki
+/.gitignore @witewiki
 
 # ------------------------------------------------------------
 # 仓库根目录下的 Markdown 知识文档
 # /*.md 只匹配根目录一层（不会匹配 docs/ 里嵌套的 md）
 # /*.md @your-github-username
 # ------------------------------------------------------------
-/*.md @weijiji
+/*.md @witewiki
 
 # ------------------------------------------------------------
 # 安全关键：CODEOWNERS 文件本身必须有人负责
